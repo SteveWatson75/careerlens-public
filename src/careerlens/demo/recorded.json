@@ -1,0 +1,821 @@
+{
+  "mode": "recorded",
+  "label": "Genuine local model outputs for an illustrative fictional profile; not a representative accuracy measurement. All 15 outputs were generated and unedited. The verification client cancelled during job finalization; that lifecycle race was subsequently fixed and regression-tested.",
+  "source_text": "Morgan Example \u2014 entirely fictional demonstration profile\n\u2022 Implemented an accessible password-reset form with a colleague's guidance, wrote regression tests and checked the released change with support. Support reported that users could complete the reset flow.\n\u2022 Independently clarified and delivered a small CSV export, wrote integration tests, monitored the release and fixed a missing-column issue raised by a user.\n\u2022 Asked a colleague for help with a deployment blocker, shared progress daily, paired on the fix and gave a code review suggesting a concrete input-validation improvement.\n\u2022 Interviewed three support colleagues about export requests, compared that feedback with delivery effort and chose the smallest useful change. After release, reviewed feedback and documented remaining limitations. No organisation-wide leadership or investment responsibility is claimed.",
+  "evidence": [
+    {
+      "id": "EXP-dfa1d53c5b7c8565",
+      "title": "Implemented an accessible password-reset form with a colleague's guidance, wrote regression tests an",
+      "organisation": "",
+      "situation": "",
+      "action": "Implemented an accessible password-reset form with a colleague's guidance, wrote regression tests and checked the released change with support. Support reported that users could complete the reset flow.",
+      "outcome": null,
+      "limitations": [
+        "Copied from the CV; role, organisation and outcome have not been inferred. Review against the source."
+      ]
+    },
+    {
+      "id": "EXP-b7e9ef972bef4ca8",
+      "title": "Independently clarified and delivered a small CSV export, wrote integration tests, monitored the rel",
+      "organisation": "",
+      "situation": "",
+      "action": "Independently clarified and delivered a small CSV export, wrote integration tests, monitored the release and fixed a missing-column issue raised by a user.",
+      "outcome": null,
+      "limitations": [
+        "Copied from the CV; role, organisation and outcome have not been inferred. Review against the source."
+      ]
+    },
+    {
+      "id": "EXP-e6e414346c771836",
+      "title": "Asked a colleague for help with a deployment blocker, shared progress daily, paired on the fix and g",
+      "organisation": "",
+      "situation": "",
+      "action": "Asked a colleague for help with a deployment blocker, shared progress daily, paired on the fix and gave a code review suggesting a concrete input-validation improvement.",
+      "outcome": null,
+      "limitations": [
+        "Copied from the CV; role, organisation and outcome have not been inferred. Review against the source."
+      ]
+    },
+    {
+      "id": "EXP-b759d5842aad2c1d",
+      "title": "Interviewed three support colleagues about export requests, compared that feedback with delivery eff",
+      "organisation": "",
+      "situation": "",
+      "action": "Interviewed three support colleagues about export requests, compared that feedback with delivery effort and chose the smallest useful change. After release, reviewed feedback and documented remaining limitations. No organisation-wide leadership or investment responsibility is claimed.",
+      "outcome": null,
+      "limitations": [
+        "Copied from the CV; role, organisation and outcome have not been inferred. Review against the source."
+      ]
+    }
+  ],
+  "result": {
+    "id": "3280931974484991954ecf523c2aa37d",
+    "document_id": "216af56f8b0e4fcca96f78367ffd3bcf",
+    "document_version": 2,
+    "framework_id": "synthetic-technology",
+    "framework_version": "1.0.0",
+    "framework_fingerprint": "7c7fe65bc8dc34ab359360e29d2d4eba6a8bfb6625e9cdb880920ce1daacba03",
+    "configuration": "product-all-competencies-v1",
+    "model": {
+      "identifier": "qwen3-4b-4bit",
+      "sha256": "9c1bbfc32fe58637ac4439035ca801f1f8ac54088700ef35a32953ed3bd4534c"
+    },
+    "cache_key": "7a90579f1774c982c040e3ae07d9c292e5be19441a15de44bb92fe255442c1b2",
+    "cache_hit": false,
+    "status": "cancelled",
+    "created_at": 1796461231.974195,
+    "total": 15,
+    "completed": 15,
+    "assessments": [
+      {
+        "competency_id": "DEMO-L1-DELIVER",
+        "evidence_ids": [
+          "EXP-dfa1d53c5b7c8565",
+          "EXP-b7e9ef972bef4ca8",
+          "EXP-e6e414346c771836",
+          "EXP-b759d5842aad2c1d"
+        ],
+        "status": "partially_supported",
+        "reasoning": "Multiple instances of completing bounded tasks with tests and feedback, but outcomes are not directly evidenced.",
+        "missing_evidence": [
+          "outcome",
+          "consistency of results",
+          "specific test results"
+        ]
+      },
+      {
+        "competency_id": "DEMO-L1-PEOPLE",
+        "evidence_ids": [
+          "EXP-dfa1d53c5b7c8565",
+          "EXP-b7e9ef972bef4ca8",
+          "EXP-e6e414346c771836",
+          "EXP-b759d5842aad2c1d"
+        ],
+        "status": "partially_supported",
+        "reasoning": "Includes asking for help, sharing progress, and collaboration, but lacks clear outcomes and consistency in evidence.",
+        "missing_evidence": [
+          "outcome evidence for all actions",
+          "consistency across multiple tasks"
+        ]
+      },
+      {
+        "competency_id": "DEMO-L1-VALUE",
+        "evidence_ids": [
+          "EXP-dfa1d53c5b7c8565",
+          "EXP-b7e9ef972bef4ca8",
+          "EXP-e6e414346c771836",
+          "EXP-b759d5842aad2c1d"
+        ],
+        "status": "partially_supported",
+        "reasoning": "Evidence shows ability to address user needs with specific actions, but outcomes are not clearly linked to the problem addressed.",
+        "missing_evidence": [
+          "outcome",
+          "limitations",
+          "clear link between task and user need"
+        ]
+      },
+      {
+        "competency_id": "DEMO-L2-DELIVER",
+        "evidence_ids": [
+          "EXP-dfa1d53c5b7c8565",
+          "EXP-b7e9ef972bef4ca8",
+          "EXP-e6e414346c771836",
+          "EXP-b759d5842aad2c1d"
+        ],
+        "status": "partially_supported",
+        "reasoning": "Multiple instances of independent technical changes with validation and follow-up, but some actions lack clear outcomes or consistency.",
+        "missing_evidence": [
+          "EXP-dfa1d53c5b7c8565: outcome not specified",
+          "EXP-b7e9ef972bef4ca8: outcome not specified",
+          "EXP-e6e414346c771836: outcome not specified",
+          "EXP-b759d5842aad2c1d: outcome not specified"
+        ]
+      },
+      {
+        "competency_id": "DEMO-L2-PEOPLE",
+        "evidence_ids": [
+          "EXP-dfa1d53c5b7c8565",
+          "EXP-b7e9ef972bef4ca8",
+          "EXP-e6e414346c771836",
+          "EXP-b759d5842aad2c1d"
+        ],
+        "status": "partially_supported",
+        "reasoning": "Multiple instances of collaboration and feedback, but outcomes and consistency not fully evidenced.",
+        "missing_evidence": [
+          "outcome",
+          "consistency",
+          "specific feedback details"
+        ]
+      },
+      {
+        "competency_id": "DEMO-L2-VALUE",
+        "evidence_ids": [
+          "EXP-dfa1d53c5b7c8565",
+          "EXP-b7e9ef972bef4ca8",
+          "EXP-e6e414346c771836",
+          "EXP-b759d5842aad2c1d"
+        ],
+        "status": "partially_supported",
+        "reasoning": "Implemented accessible password-reset form, CSV export, and deployment fix, with user feedback and testing. However, no direct evidence of evaluating user impact or deciding based on feedback.",
+        "missing_evidence": [
+          "evidence of evaluating user impact",
+          "evidence of decision based on feedback"
+        ]
+      },
+      {
+        "competency_id": "DEMO-L3-DELIVER",
+        "evidence_ids": [
+          "EXP-dfa1d53c5b7c8565",
+          "EXP-b7e9ef972bef4ca8",
+          "EXP-e6e414346c771836",
+          "EXP-b759d5842aad2c1d"
+        ],
+        "status": "partially_supported",
+        "reasoning": "Multiple instances of leading small initiatives, resolving issues, and ensuring reliability, but no explicit trade-off resolution or post-launch reliability check as required.",
+        "missing_evidence": [
+          "post-launch reliability check",
+          "explicit trade-off resolution"
+        ]
+      },
+      {
+        "competency_id": "DEMO-L3-PEOPLE",
+        "evidence_ids": [
+          "EXP-dfa1d53c5b7c8565",
+          "EXP-b7e9ef972bef4ca8",
+          "EXP-e6e414346c771836",
+          "EXP-b759d5842aad2c1d"
+        ],
+        "status": "partially_supported",
+        "reasoning": "Multiple instances of coaching, testing, and feedback loops align with the requirement, but no clear evidence of repeated coaching or shared technical decisions.",
+        "missing_evidence": [
+          "evidence of repeated coaching",
+          "evidence of coordinating technical decisions"
+        ]
+      },
+      {
+        "competency_id": "DEMO-L3-VALUE",
+        "evidence_ids": [
+          "EXP-dfa1d53c5b7c8565",
+          "EXP-b7e9ef972bef4ca8",
+          "EXP-e6e414346c771836",
+          "EXP-b759d5842aad2c1d"
+        ],
+        "status": "partially_supported",
+        "reasoning": "Evidence shows prioritization of team initiatives through user value, delivery effort, and risk, with outcomes reviewed. However, no direct evidence of prioritizing a team initiative using the specified criteria is provided.",
+        "missing_evidence": [
+          "direct evidence of prioritizing a team initiative using user value, delivery effort, and operational risk"
+        ]
+      },
+      {
+        "competency_id": "DEMO-L4-DELIVER",
+        "evidence_ids": [
+          "EXP-dfa1d53c5b7c8565",
+          "EXP-b7e9ef972bef4ca8",
+          "EXP-e6e414346c771836",
+          "EXP-b759d5842aad2c1d"
+        ],
+        "status": "partially_supported",
+        "reasoning": "Multiple instances of coordinating across teams and improving systems, but no direct evidence of sustained improvement in a shared system.",
+        "missing_evidence": [
+          "evidence of sustained improvement in a shared system",
+          "evidence of coordination across multiple teams at a higher scale"
+        ]
+      },
+      {
+        "competency_id": "DEMO-L4-PEOPLE",
+        "evidence_ids": [
+          "EXP-dfa1d53c5b7c8565",
+          "EXP-b7e9ef972bef4ca8",
+          "EXP-e6e414346c771836",
+          "EXP-b759d5842aad2c1d"
+        ],
+        "status": "partially_supported",
+        "reasoning": "Multiple instances of independent problem-solving and collaboration, but no evidence of leading technical teams or establishing lasting collaboration practices.",
+        "missing_evidence": [
+          "evidence of leading technical teams",
+          "evidence of establishing collaboration practices"
+        ]
+      },
+      {
+        "competency_id": "DEMO-L4-VALUE",
+        "evidence_ids": [
+          "EXP-dfa1d53c5b7c8565",
+          "EXP-b7e9ef972bef4ca8",
+          "EXP-e6e414346c771836",
+          "EXP-b759d5842aad2c1d"
+        ],
+        "status": "partially_supported",
+        "reasoning": "Multiple instances of collaboration, testing, and feedback loops align with aligning teams around objectives. However, no direct evidence of leading a cross-team initiative or adjusting investment based on results.",
+        "missing_evidence": [
+          "evidence of leading a cross-team initiative",
+          "evidence of adjusting investment based on results"
+        ]
+      },
+      {
+        "competency_id": "DEMO-L5-DELIVER",
+        "evidence_ids": [
+          "EXP-dfa1d53c5b7c8565",
+          "EXP-b7e9ef972bef4ca8",
+          "EXP-e6e414346c771836",
+          "EXP-b759d5842aad2c1d"
+        ],
+        "status": "insufficient_evidence",
+        "reasoning": "Evidence shows isolated technical tasks but no organisation-wide direction or long-term system health management.",
+        "missing_evidence": [
+          "organisation-wide technical direction",
+          "accountable ownership of long-term system health",
+          "adaptation plans"
+        ]
+      },
+      {
+        "competency_id": "DEMO-L5-PEOPLE",
+        "evidence_ids": [
+          "EXP-dfa1d53c5b7c8565",
+          "EXP-b7e9ef972bef4ca8",
+          "EXP-e6e414346c771836",
+          "EXP-b759d5842aad2c1d"
+        ],
+        "status": "insufficient_evidence",
+        "reasoning": "Evidence shows isolated technical leadership actions but no evidence of organisation-wide leadership, succession planning, or sustained capacity building.",
+        "missing_evidence": [
+          "organisation-wide leadership",
+          "succession planning",
+          "sustained capacity building"
+        ]
+      },
+      {
+        "competency_id": "DEMO-L5-VALUE",
+        "evidence_ids": [
+          "EXP-dfa1d53c5b7c8565",
+          "EXP-b7e9ef972bef4ca8",
+          "EXP-e6e414346c771836",
+          "EXP-b759d5842aad2c1d"
+        ],
+        "status": "insufficient_evidence",
+        "reasoning": "Evidence shows isolated technical tasks but no evidence of shaping organisation-wide investment decisions, balancing strategic value, cost, and risk over time.",
+        "missing_evidence": [
+          "evidence of strategic decision-making",
+          "evidence of long-term risk management",
+          "evidence of cost-benefit analysis"
+        ]
+      }
+    ],
+    "failures": {},
+    "timings": {
+      "model_load_seconds": 1.364,
+      "total_seconds": 272.557
+    },
+    "recommendation": {
+      "framework_id": "synthetic-technology",
+      "framework_version": "1.0.0",
+      "framework_fingerprint": "7c7fe65bc8dc34ab359360e29d2d4eba6a8bfb6625e9cdb880920ce1daacba03",
+      "policy": "cumulative_all_pillars_v1",
+      "indicative_level": null,
+      "level_name": null,
+      "human_calibration_required": true,
+      "reason": "No level can be established under the cumulative rules from the currently assessed evidence.",
+      "coverage": {
+        "total": 15,
+        "selected": 15,
+        "assessed": 15,
+        "failed": 0,
+        "unassessed": 0,
+        "supported": 0,
+        "partially_supported": 12,
+        "insufficient_evidence": 3
+      },
+      "selected_ids": [
+        "DEMO-L1-DELIVER",
+        "DEMO-L1-PEOPLE",
+        "DEMO-L1-VALUE",
+        "DEMO-L2-DELIVER",
+        "DEMO-L2-PEOPLE",
+        "DEMO-L2-VALUE",
+        "DEMO-L3-DELIVER",
+        "DEMO-L3-PEOPLE",
+        "DEMO-L3-VALUE",
+        "DEMO-L4-DELIVER",
+        "DEMO-L4-PEOPLE",
+        "DEMO-L4-VALUE",
+        "DEMO-L5-DELIVER",
+        "DEMO-L5-PEOPLE",
+        "DEMO-L5-VALUE"
+      ],
+      "failed_ids": [],
+      "unassessed_ids": [],
+      "pillars": {
+        "Delivery": {
+          "indicative_level": null,
+          "supported": [],
+          "unresolved": [
+            "DEMO-L1-DELIVER",
+            "DEMO-L2-DELIVER",
+            "DEMO-L3-DELIVER",
+            "DEMO-L4-DELIVER",
+            "DEMO-L5-DELIVER"
+          ]
+        },
+        "People": {
+          "indicative_level": null,
+          "supported": [],
+          "unresolved": [
+            "DEMO-L1-PEOPLE",
+            "DEMO-L2-PEOPLE",
+            "DEMO-L3-PEOPLE",
+            "DEMO-L4-PEOPLE",
+            "DEMO-L5-PEOPLE"
+          ]
+        },
+        "Value": {
+          "indicative_level": null,
+          "supported": [],
+          "unresolved": [
+            "DEMO-L1-VALUE",
+            "DEMO-L2-VALUE",
+            "DEMO-L3-VALUE",
+            "DEMO-L4-VALUE",
+            "DEMO-L5-VALUE"
+          ]
+        }
+      },
+      "supporting_evidence_ids": [],
+      "emerging_higher_level_competencies": [],
+      "gaps": [
+        {
+          "competency_id": "DEMO-L1-DELIVER",
+          "level": "L1",
+          "pillar": "Delivery",
+          "status": "partially_supported",
+          "requirement": "Complete a bounded technical task with guidance, check its behaviour and describe the result.",
+          "questions": [
+            "outcome",
+            "consistency of results",
+            "specific test results"
+          ]
+        },
+        {
+          "competency_id": "DEMO-L1-PEOPLE",
+          "level": "L1",
+          "pillar": "People",
+          "status": "partially_supported",
+          "requirement": "Ask for help when blocked and share task progress clearly with a colleague.",
+          "questions": [
+            "outcome evidence for all actions",
+            "consistency across multiple tasks"
+          ]
+        },
+        {
+          "competency_id": "DEMO-L1-VALUE",
+          "level": "L1",
+          "pillar": "Value",
+          "status": "partially_supported",
+          "requirement": "Explain who uses a delivered change and what problem that change addresses.",
+          "questions": [
+            "outcome",
+            "limitations",
+            "clear link between task and user need"
+          ]
+        },
+        {
+          "competency_id": "DEMO-L2-DELIVER",
+          "level": "L2",
+          "pillar": "Delivery",
+          "status": "partially_supported",
+          "requirement": "Own a small technical change from clarification through implementation, validation and release follow-up.",
+          "questions": [
+            "EXP-dfa1d53c5b7c8565: outcome not specified",
+            "EXP-b7e9ef972bef4ca8: outcome not specified",
+            "EXP-e6e414346c771836: outcome not specified",
+            "EXP-b759d5842aad2c1d: outcome not specified"
+          ]
+        },
+        {
+          "competency_id": "DEMO-L2-PEOPLE",
+          "level": "L2",
+          "pillar": "People",
+          "status": "partially_supported",
+          "requirement": "Collaborate constructively on implementation and give actionable feedback that helps a colleague.",
+          "questions": [
+            "outcome",
+            "consistency",
+            "specific feedback details"
+          ]
+        },
+        {
+          "competency_id": "DEMO-L2-VALUE",
+          "level": "L2",
+          "pillar": "Value",
+          "status": "partially_supported",
+          "requirement": "Use feedback or a simple measure to decide whether a delivered change helped its intended users.",
+          "questions": [
+            "evidence of evaluating user impact",
+            "evidence of decision based on feedback"
+          ]
+        },
+        {
+          "competency_id": "DEMO-L3-DELIVER",
+          "level": "L3",
+          "pillar": "Delivery",
+          "status": "partially_supported",
+          "requirement": "Lead delivery of a team-sized technical initiative, resolve trade-offs and follow reliability after launch.",
+          "questions": [
+            "post-launch reliability check",
+            "explicit trade-off resolution"
+          ]
+        },
+        {
+          "competency_id": "DEMO-L3-PEOPLE",
+          "level": "L3",
+          "pillar": "People",
+          "status": "partially_supported",
+          "requirement": "Help team members grow through repeated coaching and coordinate shared technical decisions.",
+          "questions": [
+            "evidence of repeated coaching",
+            "evidence of coordinating technical decisions"
+          ]
+        },
+        {
+          "competency_id": "DEMO-L3-VALUE",
+          "level": "L3",
+          "pillar": "Value",
+          "status": "partially_supported",
+          "requirement": "Prioritise a team initiative using user value, delivery effort and operational risk, and review the outcome.",
+          "questions": [
+            "direct evidence of prioritizing a team initiative using user value, delivery effort, and operational risk"
+          ]
+        },
+        {
+          "competency_id": "DEMO-L4-DELIVER",
+          "level": "L4",
+          "pillar": "Delivery",
+          "status": "partially_supported",
+          "requirement": "Coordinate technical direction across multiple teams and demonstrate sustained improvement in a shared system.",
+          "questions": [
+            "evidence of sustained improvement in a shared system",
+            "evidence of coordination across multiple teams at a higher scale"
+          ]
+        },
+        {
+          "competency_id": "DEMO-L4-PEOPLE",
+          "level": "L4",
+          "pillar": "People",
+          "status": "partially_supported",
+          "requirement": "Develop technical leaders across teams and establish collaboration practices that persist without direct intervention.",
+          "questions": [
+            "evidence of leading technical teams",
+            "evidence of establishing collaboration practices"
+          ]
+        },
+        {
+          "competency_id": "DEMO-L4-VALUE",
+          "level": "L4",
+          "pillar": "Value",
+          "status": "partially_supported",
+          "requirement": "Align several teams around a measurable product or operational objective and adjust investment using results.",
+          "questions": [
+            "evidence of leading a cross-team initiative",
+            "evidence of adjusting investment based on results"
+          ]
+        },
+        {
+          "competency_id": "DEMO-L5-DELIVER",
+          "level": "L5",
+          "pillar": "Delivery",
+          "status": "insufficient_evidence",
+          "requirement": "Set organisation-wide technical direction with accountable ownership of long-term system health and adaptation.",
+          "questions": [
+            "organisation-wide technical direction",
+            "accountable ownership of long-term system health",
+            "adaptation plans"
+          ]
+        },
+        {
+          "competency_id": "DEMO-L5-PEOPLE",
+          "level": "L5",
+          "pillar": "People",
+          "status": "insufficient_evidence",
+          "requirement": "Build durable organisation-wide technical leadership capacity and succession through other leaders.",
+          "questions": [
+            "organisation-wide leadership",
+            "succession planning",
+            "sustained capacity building"
+          ]
+        },
+        {
+          "competency_id": "DEMO-L5-VALUE",
+          "level": "L5",
+          "pillar": "Value",
+          "status": "insufficient_evidence",
+          "requirement": "Shape organisation-wide technical investment by balancing strategic value, cost and material risk over time.",
+          "questions": [
+            "evidence of strategic decision-making",
+            "evidence of long-term risk management",
+            "evidence of cost-benefit analysis"
+          ]
+        }
+      ],
+      "limitations": [
+        "Synthetic demonstration rules are illustrative, not an official employer promotion policy.",
+        "Insufficient or missing evidence does not establish insufficient ability.",
+        "Local model judgements require human review. This tool supports development conversations, not automated employment decisions."
+      ]
+    },
+    "stale": false,
+    "measurements": [
+      {
+        "competency_id": "DEMO-L1-DELIVER",
+        "input_tokens": 779,
+        "output_tokens": 124,
+        "seconds": 16.102
+      },
+      {
+        "competency_id": "DEMO-L1-PEOPLE",
+        "input_tokens": 776,
+        "output_tokens": 127,
+        "seconds": 16.761
+      },
+      {
+        "competency_id": "DEMO-L1-VALUE",
+        "input_tokens": 774,
+        "output_tokens": 128,
+        "seconds": 16.382
+      },
+      {
+        "competency_id": "DEMO-L2-DELIVER",
+        "input_tokens": 779,
+        "output_tokens": 197,
+        "seconds": 23.589
+      },
+      {
+        "competency_id": "DEMO-L2-PEOPLE",
+        "input_tokens": 779,
+        "output_tokens": 119,
+        "seconds": 15.733
+      },
+      {
+        "competency_id": "DEMO-L2-VALUE",
+        "input_tokens": 778,
+        "output_tokens": 143,
+        "seconds": 17.775
+      },
+      {
+        "competency_id": "DEMO-L3-DELIVER",
+        "input_tokens": 784,
+        "output_tokens": 133,
+        "seconds": 22.449
+      },
+      {
+        "competency_id": "DEMO-L3-PEOPLE",
+        "input_tokens": 778,
+        "output_tokens": 135,
+        "seconds": 16.854
+      },
+      {
+        "competency_id": "DEMO-L3-VALUE",
+        "input_tokens": 785,
+        "output_tokens": 152,
+        "seconds": 19.558
+      },
+      {
+        "competency_id": "DEMO-L4-DELIVER",
+        "input_tokens": 778,
+        "output_tokens": 139,
+        "seconds": 17.206
+      },
+      {
+        "competency_id": "DEMO-L4-PEOPLE",
+        "input_tokens": 776,
+        "output_tokens": 131,
+        "seconds": 17.738
+      },
+      {
+        "competency_id": "DEMO-L4-VALUE",
+        "input_tokens": 778,
+        "output_tokens": 148,
+        "seconds": 19.501
+      },
+      {
+        "competency_id": "DEMO-L5-DELIVER",
+        "input_tokens": 780,
+        "output_tokens": 131,
+        "seconds": 15.993
+      },
+      {
+        "competency_id": "DEMO-L5-PEOPLE",
+        "input_tokens": 775,
+        "output_tokens": 132,
+        "seconds": 17.757
+      },
+      {
+        "competency_id": "DEMO-L5-VALUE",
+        "input_tokens": 780,
+        "output_tokens": 144,
+        "seconds": 16.531
+      }
+    ],
+    "current_competency": null,
+    "framework_snapshot": {
+      "id": "synthetic-technology",
+      "name": "CareerLens Synthetic Technology",
+      "version": "1.0.0",
+      "synthetic": true,
+      "levels": [
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5"
+      ],
+      "level_names": {
+        "L1": "Contributing practitioner",
+        "L2": "Independent practitioner",
+        "L3": "Team technical lead",
+        "L4": "Cross-team technical leader",
+        "L5": "Organisation technical steward"
+      },
+      "policy": "cumulative_all_pillars_v1",
+      "guidance": "Independently authored illustrative framework, not an employer policy. Assess every competency across all five levels and all three pillars. Require directly attributed, completed actions at the stated scope; outcomes and consistency must be evidenced where requested. Titles, tenure, employer reputation and personal characteristics do not establish competence. Repeated descriptions of one event do not establish repeated performance. Partial, uncertain, contradictory, failed and unassessed requirements do not clear a level. A level requires every competency at that and each lower declared level to be supported with no unresolved evidence gaps. Higher-level evidence is reported separately and never substitutes for an unresolved prerequisite. A human must calibrate every recommendation.",
+      "sufficiency_examples": {
+        "DEMO-L1-DELIVER": "A small implemented fix with test results, the individual contribution and the guidance received.",
+        "DEMO-L1-PEOPLE": "A concrete blocker, the help requested and an example of a useful progress update.",
+        "DEMO-L1-VALUE": "A named user need and a clear link between the task and that need.",
+        "DEMO-L2-DELIVER": "A specific change, decisions made independently, checks performed and what happened after release.",
+        "DEMO-L2-PEOPLE": "A collaboration example and the actual feedback or support provided, rather than a job title.",
+        "DEMO-L2-VALUE": "A user observation or measure, its limits and how it informed a subsequent decision.",
+        "DEMO-L3-DELIVER": "Personal ownership of a multi-person initiative, an explicit trade-off and a post-launch reliability check.",
+        "DEMO-L3-PEOPLE": "More than a single advice session: recurring coaching, a concrete change in practice and clear attribution.",
+        "DEMO-L3-VALUE": "Alternatives considered, value and risk assumptions, the decision and what was learned from the outcome.",
+        "DEMO-L4-DELIVER": "Cross-team scope, personal responsibility, adoption and evidence of improvement observed over time.",
+        "DEMO-L4-PEOPLE": "Specific leaders supported, repeated support and a practice used independently by multiple teams.",
+        "DEMO-L4-VALUE": "An agreed shared objective, resource trade-offs, results and an example of changing investment.",
+        "DEMO-L5-DELIVER": "Organisation-wide decisions, governance, sustained results and a documented change when assumptions failed.",
+        "DEMO-L5-PEOPLE": "Leadership mechanisms spanning the organisation, successors developed and evidence of continuity over time.",
+        "DEMO-L5-VALUE": "Accountable strategic investment decisions, explicit costs and risks, and repeated review of realised value."
+      },
+      "fingerprint": "7c7fe65bc8dc34ab359360e29d2d4eba6a8bfb6625e9cdb880920ce1daacba03",
+      "competencies": [
+        {
+          "id": "DEMO-L1-DELIVER",
+          "track": "TECH",
+          "level": "L1",
+          "pillar": "Delivery",
+          "requirement": "Complete a bounded technical task with guidance, check its behaviour and describe the result.",
+          "source_page": 1
+        },
+        {
+          "id": "DEMO-L1-PEOPLE",
+          "track": "TECH",
+          "level": "L1",
+          "pillar": "People",
+          "requirement": "Ask for help when blocked and share task progress clearly with a colleague.",
+          "source_page": 1
+        },
+        {
+          "id": "DEMO-L1-VALUE",
+          "track": "TECH",
+          "level": "L1",
+          "pillar": "Value",
+          "requirement": "Explain who uses a delivered change and what problem that change addresses.",
+          "source_page": 1
+        },
+        {
+          "id": "DEMO-L2-DELIVER",
+          "track": "TECH",
+          "level": "L2",
+          "pillar": "Delivery",
+          "requirement": "Own a small technical change from clarification through implementation, validation and release follow-up.",
+          "source_page": 1
+        },
+        {
+          "id": "DEMO-L2-PEOPLE",
+          "track": "TECH",
+          "level": "L2",
+          "pillar": "People",
+          "requirement": "Collaborate constructively on implementation and give actionable feedback that helps a colleague.",
+          "source_page": 1
+        },
+        {
+          "id": "DEMO-L2-VALUE",
+          "track": "TECH",
+          "level": "L2",
+          "pillar": "Value",
+          "requirement": "Use feedback or a simple measure to decide whether a delivered change helped its intended users.",
+          "source_page": 1
+        },
+        {
+          "id": "DEMO-L3-DELIVER",
+          "track": "TECH",
+          "level": "L3",
+          "pillar": "Delivery",
+          "requirement": "Lead delivery of a team-sized technical initiative, resolve trade-offs and follow reliability after launch.",
+          "source_page": 1
+        },
+        {
+          "id": "DEMO-L3-PEOPLE",
+          "track": "TECH",
+          "level": "L3",
+          "pillar": "People",
+          "requirement": "Help team members grow through repeated coaching and coordinate shared technical decisions.",
+          "source_page": 1
+        },
+        {
+          "id": "DEMO-L3-VALUE",
+          "track": "TECH",
+          "level": "L3",
+          "pillar": "Value",
+          "requirement": "Prioritise a team initiative using user value, delivery effort and operational risk, and review the outcome.",
+          "source_page": 1
+        },
+        {
+          "id": "DEMO-L4-DELIVER",
+          "track": "TECH",
+          "level": "L4",
+          "pillar": "Delivery",
+          "requirement": "Coordinate technical direction across multiple teams and demonstrate sustained improvement in a shared system.",
+          "source_page": 1
+        },
+        {
+          "id": "DEMO-L4-PEOPLE",
+          "track": "TECH",
+          "level": "L4",
+          "pillar": "People",
+          "requirement": "Develop technical leaders across teams and establish collaboration practices that persist without direct intervention.",
+          "source_page": 1
+        },
+        {
+          "id": "DEMO-L4-VALUE",
+          "track": "TECH",
+          "level": "L4",
+          "pillar": "Value",
+          "requirement": "Align several teams around a measurable product or operational objective and adjust investment using results.",
+          "source_page": 1
+        },
+        {
+          "id": "DEMO-L5-DELIVER",
+          "track": "TECH",
+          "level": "L5",
+          "pillar": "Delivery",
+          "requirement": "Set organisation-wide technical direction with accountable ownership of long-term system health and adaptation.",
+          "source_page": 1
+        },
+        {
+          "id": "DEMO-L5-PEOPLE",
+          "track": "TECH",
+          "level": "L5",
+          "pillar": "People",
+          "requirement": "Build durable organisation-wide technical leadership capacity and succession through other leaders.",
+          "source_page": 1
+        },
+        {
+          "id": "DEMO-L5-VALUE",
+          "track": "TECH",
+          "level": "L5",
+          "pillar": "Value",
+          "requirement": "Shape organisation-wide technical investment by balancing strategic value, cost and material risk over time.",
+          "source_page": 1
+        }
+      ],
+      "total_competencies": 15
+    }
+  }
+}

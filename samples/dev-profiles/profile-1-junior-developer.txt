@@ -1,0 +1,9 @@
+Alex Fabled — entirely fictional junior software developer profile
+Junior Software Developer | Hearthnote Apps | 2023–2025
+• Implemented a saved-search feature in the team's web app, following an existing pattern, and added unit tests for the new filter logic.
+• Fixed a broken pagination bug by reproducing it with a colleague, tracing the cause and shipping a small fix after review.
+• Asked a senior developer for help when a release failed, then wrote down the steps so the next deploy went more smoothly.
+• Attended a weekly code review and applied feedback about clearer variable names and smaller functions.
+• Learned to write integration tests for a checkout form and checked the result with a support colleague before release.
+Education: Example Institute, BSc Computer Science, 2022
+Note: no budget, hiring or organisation-wide responsibility is claimed.

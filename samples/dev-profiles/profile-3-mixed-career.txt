@@ -1,0 +1,13 @@
+Dana Fabled — entirely fictional mixed-career professional profile
+Operations Manager | Example Retail Services | 2014–2022
+• Managed a team of nine across two sites, set weekly rotas and resolved staffing conflicts during peak periods.
+• Owned a £400k annual operating budget, compared two supplier options and chose the one with lower total cost and shorter lead time.
+• Coached two team leads through a difficult restructure; both stayed and later ran their own site schedules.
+• Introduced a simple stock-count process that reduced weekly discrepancies, and reviewed results with the regional lead each month.
+Software Developer | Example Digital Studio | 2022–2025
+• Built a reporting dashboard with a colleague, wrote tests for the summary totals and fixed a defect raised by a user.
+• Learned a new backend framework, asked for review on a data model and documented the setup for the next developer.
+• Compared two ways to export customer data, wrote down trade-offs and recommended the smaller change to the product owner.
+• Presented a short demo to the operations team, naming who used the report and which limitations remained.
+Education: Example College, Business Diploma, 2013; Example Institute, Software Development Certificate, 2022
+Note: fictional. Management and commercial experience is from retail operations, not software engineering; technical scope is that of a recent developer.

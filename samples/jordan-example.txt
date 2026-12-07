@@ -1,0 +1,8 @@
+Jordan Fictional — synthetic demonstration CV
+Application support analyst | Example Systems | 2021–2025
+• Built a shared incident tracker for six colleagues and checked each release note before publishing.
+• Led a weekly planning meeting and asked a senior engineer for help when a deployment blocked the team.
+• Reduced overdue support tickets from 18 to 7 over three months by triaging requests every morning.
+• Documented the handover process so another analyst could cover a two-week absence.
+• Explained to the operations manager who used the reporting change and what problem it addressed.
+Education: Example University, 2020

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "DEMO-L1-DELIVER",
+    "track": "TECH",
+    "level": "L1",
+    "pillar": "Delivery",
+    "requirement": "Complete a bounded technical task with guidance, check its behaviour and describe the result.",
+    "source_page": 1
+  },
+  {
+    "id": "DEMO-L1-PEOPLE",
+    "track": "TECH",
+    "level": "L1",
+    "pillar": "People",
+    "requirement": "Ask for help when blocked and share task progress clearly with a colleague.",
+    "source_page": 1
+  },
+  {
+    "id": "DEMO-L1-VALUE",
+    "track": "TECH",
+    "level": "L1",
+    "pillar": "Value",
+    "requirement": "Explain who uses a delivered change and what problem that change addresses.",
+    "source_page": 1
+  },
+  {
+    "id": "DEMO-L2-DELIVER",
+    "track": "TECH",
+    "level": "L2",
+    "pillar": "Delivery",
+    "requirement": "Own a small technical change from clarification through implementation, validation and release follow-up.",
+    "source_page": 1
+  },
+  {
+    "id": "DEMO-L2-PEOPLE",
+    "track": "TECH",
+    "level": "L2",
+    "pillar": "People",
+    "requirement": "Collaborate constructively on implementation and give actionable feedback that helps a colleague.",
+    "source_page": 1
+  },
+  {
+    "id": "DEMO-L2-VALUE",
+    "track": "TECH",
+    "level": "L2",
+    "pillar": "Value",
+    "requirement": "Use feedback or a simple measure to decide whether a delivered change helped its intended users.",
+    "source_page": 1
+  },
+  {
+    "id": "DEMO-L3-DELIVER",
+    "track": "TECH",
+    "level": "L3",
+    "pillar": "Delivery",
+    "requirement": "Lead delivery of a team-sized technical initiative, resolve trade-offs and follow reliability after launch.",
+    "source_page": 1
+  },
+  {
+    "id": "DEMO-L3-PEOPLE",
+    "track": "TECH",
+    "level": "L3",
+    "pillar": "People",
+    "requirement": "Help team members grow through repeated coaching and coordinate shared technical decisions.",
+    "source_page": 1
+  },
+  {
+    "id": "DEMO-L3-VALUE",
+    "track": "TECH",
+    "level": "L3",
+    "pillar": "Value",
+    "requirement": "Prioritise a team initiative using user value, delivery effort and operational risk, and review the outcome.",
+    "source_page": 1
+  },
+  {
+    "id": "DEMO-L4-DELIVER",
+    "track": "TECH",
+    "level": "L4",
+    "pillar": "Delivery",
+    "requirement": "Coordinate technical direction across multiple teams and demonstrate sustained improvement in a shared system.",
+    "source_page": 1
+  },
+  {
+    "id": "DEMO-L4-PEOPLE",
+    "track": "TECH",
+    "level": "L4",
+    "pillar": "People",
+    "requirement": "Develop technical leaders across teams and establish collaboration practices that persist without direct intervention.",
+    "source_page": 1
+  },
+  {
+    "id": "DEMO-L4-VALUE",
+    "track": "TECH",
+    "level": "L4",
+    "pillar": "Value",
+    "requirement": "Align several teams around a measurable product or operational objective and adjust investment using results.",
+    "source_page": 1
+  },
+  {
+    "id": "DEMO-L5-DELIVER",
+    "track": "TECH",
+    "level": "L5",
+    "pillar": "Delivery",
+    "requirement": "Set organisation-wide technical direction with accountable ownership of long-term system health and adaptation.",
+    "source_page": 1
+  },
+  {
+    "id": "DEMO-L5-PEOPLE",
+    "track": "TECH",
+    "level": "L5",
+    "pillar": "People",
+    "requirement": "Build durable organisation-wide technical leadership capacity and succession through other leaders.",
+    "source_page": 1
+  },
+  {
+    "id": "DEMO-L5-VALUE",
+    "track": "TECH",
+    "level": "L5",
+    "pillar": "Value",
+    "requirement": "Shape organisation-wide technical investment by balancing strategic value, cost and material risk over time.",
+    "source_page": 1
+  }
+]

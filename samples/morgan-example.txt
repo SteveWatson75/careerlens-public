@@ -1,0 +1,5 @@
+Morgan Example — entirely fictional demonstration profile
+• Implemented an accessible password-reset form with a colleague's guidance, wrote regression tests and checked the released change with support. Support reported that users could complete the reset flow.
+• Independently clarified and delivered a small CSV export, wrote integration tests, monitored the release and fixed a missing-column issue raised by a user.
+• Asked a colleague for help with a deployment blocker, shared progress daily, paired on the fix and gave a code review suggesting a concrete input-validation improvement.
+• Interviewed three support colleagues about export requests, compared that feedback with delivery effort and chose the smallest useful change. After release, reviewed feedback and documented remaining limitations. No organisation-wide leadership or investment responsibility is claimed.

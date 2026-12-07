@@ -1,0 +1,10 @@
+Ravi Fabled — entirely fictional experienced senior developer profile
+Senior Software Engineer | Northwind Logistics Platform | 2017–2025
+• Led the redesign of the order-tracking service, compared two architecture options, documented cost and risk, and recommended the simpler queue-based approach.
+• Delivered a migration that cut nightly processing time from 90 to 25 minutes; support confirmed fewer late orders after release.
+• Mentored three engineers over two years; two later led their own service changes and one presented at the team's design review.
+• Worked with the operations manager to agree which customer reports mattered, then built the smallest version and reviewed adoption with two regional teams.
+• Reviewed and approved changes from colleagues, explaining failure modes and asking for concrete tests before merge.
+• Presented a quarterly reliability review to the engineering lead, naming who used the service, which decisions it informed and which limits remained.
+Education: Example University, BSc Software Engineering, 2016
+Note: fictional; no investor, organisation-wide or hiring authority is claimed.

@@ -1,0 +1,39 @@
+{
+  "id": "synthetic-technology",
+  "name": "CareerLens Synthetic Technology",
+  "version": "1.0.0",
+  "synthetic": true,
+  "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5"
+  ],
+  "level_names": {
+    "L1": "Contributing practitioner",
+    "L2": "Independent practitioner",
+    "L3": "Team technical lead",
+    "L4": "Cross-team technical leader",
+    "L5": "Organisation technical steward"
+  },
+  "policy": "cumulative_all_pillars_v1",
+  "guidance": "Independently authored illustrative framework, not an employer policy. Assess every competency across all five levels and all three pillars. Require directly attributed, completed actions at the stated scope; outcomes and consistency must be evidenced where requested. Titles, tenure, employer reputation and personal characteristics do not establish competence. Repeated descriptions of one event do not establish repeated performance. Partial, uncertain, contradictory, failed and unassessed requirements do not clear a level. A level requires every competency at that and each lower declared level to be supported with no unresolved evidence gaps. Higher-level evidence is reported separately and never substitutes for an unresolved prerequisite. A human must calibrate every recommendation.",
+  "sufficiency_examples": {
+    "DEMO-L1-DELIVER": "A small implemented fix with test results, the individual contribution and the guidance received.",
+    "DEMO-L1-PEOPLE": "A concrete blocker, the help requested and an example of a useful progress update.",
+    "DEMO-L1-VALUE": "A named user need and a clear link between the task and that need.",
+    "DEMO-L2-DELIVER": "A specific change, decisions made independently, checks performed and what happened after release.",
+    "DEMO-L2-PEOPLE": "A collaboration example and the actual feedback or support provided, rather than a job title.",
+    "DEMO-L2-VALUE": "A user observation or measure, its limits and how it informed a subsequent decision.",
+    "DEMO-L3-DELIVER": "Personal ownership of a multi-person initiative, an explicit trade-off and a post-launch reliability check.",
+    "DEMO-L3-PEOPLE": "More than a single advice session: recurring coaching, a concrete change in practice and clear attribution.",
+    "DEMO-L3-VALUE": "Alternatives considered, value and risk assumptions, the decision and what was learned from the outcome.",
+    "DEMO-L4-DELIVER": "Cross-team scope, personal responsibility, adoption and evidence of improvement observed over time.",
+    "DEMO-L4-PEOPLE": "Specific leaders supported, repeated support and a practice used independently by multiple teams.",
+    "DEMO-L4-VALUE": "An agreed shared objective, resource trade-offs, results and an example of changing investment.",
+    "DEMO-L5-DELIVER": "Organisation-wide decisions, governance, sustained results and a documented change when assumptions failed.",
+    "DEMO-L5-PEOPLE": "Leadership mechanisms spanning the organisation, successors developed and evidence of continuity over time.",
+    "DEMO-L5-VALUE": "Accountable strategic investment decisions, explicit costs and risks, and repeated review of realised value."
+  }
+}

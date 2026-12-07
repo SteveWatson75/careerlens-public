@@ -1,0 +1,8 @@
+Priya Example — entirely fictional demonstration profile
+Data analyst | Example Retail Group | 2019–2024
+• Built a weekly stock report for three regional managers and checked the totals against the source system before release.
+• Fixed a duplicated-order defect by reproducing it with a colleague, writing a test and explaining the cause to the support team.
+• Coached two new analysts on the reporting process over several months; both later ran the weekly report without my help.
+• Compared two delivery options for a customer-feedback summary, documented the cost and risk of each, and recommended the smaller option.
+• Presented a quarterly review to the operations lead, naming who used the report, what decision it informed and which limits remained.
+Education: Example College, 2018
