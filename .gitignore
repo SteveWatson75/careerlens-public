@@ -1,0 +1,24 @@
+# Private data
+data/
+models/
+adapters/
+results/
+/.execution/
+/docs/release/
+
+# Environment and caches
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Local web dependencies
+web/node_modules/
+
+# Distribution build output
+/dist/
+
+# macOS metadata
+.DS_Store
